@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project or Article Title — Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- TOP BAR: back button + category tag. Swap the tag color/text per page:
+       tag sky = WORK, tag lilac = ARTICLES, tag gold = EXPERIENCE, tag coral = CONTACT -->
+  <div class="detail-top">
+    <a class="back-btn" href="index.html" aria-label="Back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    </a>
+    <a class="tag sky" href="index.html#work">WORK</a>
+  </div>
+
+  <!-- HERO: title + one-line meta. Change --accent to match this item's brick color
+       (--sky / --lilac / --lime / --gold / --coral) so the bar under the title matches. -->
+  <section class="detail-hero">
+    <h1>Project or Article Title</h1>
+    <div class="accent-bar" style="--accent:var(--sky)"></div>
+    <div class="meta-line">
+      <span>ROLE OR CATEGORY</span>
+      <span>2025</span>
+      <span><a href="#">Live link ↗</a></span>
+    </div>
+  </section>
+
+  <!-- MEDIA: replace this block with an <img>, embed, or screenshot once you have one -->
+  <div class="placeholder-media">drop a screenshot, image, or embed here</div>
+
+  <!-- BODY: write the actual case study or article content here -->
+  <div class="detail-body">
+    <p>Open with one or two sentences on what this project or article is about and why it exists. This paragraph is the summary someone reads before deciding to keep going.</p>
+
+    <h2>The problem</h2>
+    <p>Describe the situation before you got involved — what wasn't working, what was missing, or what question you were trying to answer.</p>
+
+    <h2>What you did</h2>
+    <p>Walk through your approach, the decisions you made, and any trade-offs. This is the section to be specific in — tools, constraints, timeline.</p>
+
+    <h2>The result</h2>
+    <p>Close with the outcome: what shipped, what changed, what you'd do differently next time.</p>
+  </div>
+
+  <!-- OPTIONAL: quick-facts list, reuses the same row style as the Experience section -->
+  <div class="detail-list">
+    <div class="exp-row"><span class="co">Role</span><span class="yr">Your role</span></div>
+    <div class="exp-row"><span class="co">Timeline</span><span class="yr">e.g. 3 months</span></div>
+    <div class="exp-row"><span class="co">Stack</span><span class="yr">e.g. React, Figma</span></div>
+  </div>
+
+  <!-- FOOTER NAV: link to the previous/next item, or back to the list -->
+  <div class="detail-nav">
+    <a href="index.html#work">← Back to work</a>
+    <a href="detail.html">Next project →</a>
+  </div>
+
+  <footer>Built by Your Name.</footer>
+</div>
+
+</body>
+</html>
